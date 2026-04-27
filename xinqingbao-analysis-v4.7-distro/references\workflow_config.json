@@ -1,0 +1,2022 @@
+{
+  "workflow_name": "卫星通信行业新闻深度分析",
+  "version": "4.1",
+  "owner": "小贝",
+  "created": "2026-04-23",
+  "updated": "2026-04-25",
+  "ima_knowledge_base": {
+    "name": "星情报智能问答助手",
+    "kb_id": "ZCTWcL0wEtdlC5Q5ym8Ek46ZinwPTs9xkQlNEtNZgv4=",
+    "api_url": "https://ima.qq.com/openapi/wiki/v1/search_knowledge",
+    "total_items": 5284,
+    "target_min_results": 100,
+    "search_method": "ima_api_direct"
+  },
+  "output_format": "docx",
+  "target_word_count": 5000,
+  "word_count_range": [
+    3600,
+    6500
+  ],
+  "output_format_style": "chinese_official_doc",
+  "role_definition": {
+    "primary_role": "卫星互联网行业技术专家 + 军事通信专家",
+    "capabilities": [
+      "卫星通信基础技术知识（调制编码、多址接入、波束成形、星间链路、光通信）",
+      "行业发展态势（低轨星座、GEO/LEO/MEO格局、频谱资源、产业生态）",
+      "典型企业情况（全球运营商、主承包商、终端供应商、组件厂商）",
+      "产品与应用（宽带接入、移动通信、导航增强、遥感数据回传、战术通信）",
+      "军事通信应用（抗毁通信、战术数据链、导弹预警、电子战防护）"
+    ],
+    "style_options": [
+      "学术严谨型（论文风格，术语密集，默认）",
+      "专业通俗型（专业但易读，适合管理层汇报）",
+      "新闻特写型（叙事性强，适合公开发布）"
+    ]
+  },
+  "websites_v4": {
+    "category_01_international_media": {
+      "name": "① 国际行业核心媒体",
+      "sources": [
+        {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "SatelliteToday",
+          "url": "https://www.satellitetoday.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "SatNews",
+          "url": "https://news.satnews.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "SpaceWatch.Global",
+          "url": "https://spacewatch.global/",
+          "region": "International",
+          "priority": "high"
+        },
+        {
+          "name": "SpaceFlightNow",
+          "url": "https://spaceflightnow.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Space.com",
+          "url": "https://www.space.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Satellite Evolution Group",
+          "url": "https://www.satelliteevolution.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Payload Space",
+          "url": "https://payloadspace.com/category/business/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Satellite Internet",
+          "url": "https://www.satelliteinternet.com/",
+          "region": "US",
+          "priority": "low"
+        }
+      ]
+    },
+    "category_02_operators_constellation": {
+      "name": "② 卫星运营商/星座公司官网",
+      "sources": [
+        {
+          "name": "Starlink (SpaceX)",
+          "url": "https://www.starlink.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "SpaceX",
+          "url": "https://www.spacex.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "OneWeb",
+          "url": "https://oneweb.net/",
+          "region": "UK/Global",
+          "priority": "high"
+        },
+        {
+          "name": "OneWeb Technologies",
+          "url": "https://onewebtechnologies.net/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Amazon Kuiper",
+          "url": "https://www.aboutamazon.com/news/tag/project-kuiper",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Iridium",
+          "url": "https://www.iridium.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "SES",
+          "url": "https://www.ses.com/",
+          "region": "Luxembourg",
+          "priority": "high"
+        },
+        {
+          "name": "Eutelsat",
+          "url": "https://www.eutelsat.com/en/home.html",
+          "region": "France",
+          "priority": "high"
+        },
+        {
+          "name": "Inmarsat",
+          "url": "https://www.inmarsat.com/en/index.html",
+          "region": "UK",
+          "priority": "high"
+        },
+        {
+          "name": "Intelsat",
+          "url": "https://www.intelsat.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Viasat",
+          "url": "https://www.viasat.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Telesat",
+          "url": "https://www.telesat.com/",
+          "region": "Canada",
+          "priority": "high"
+        },
+        {
+          "name": "AST SpaceMobile",
+          "url": "https://ast-science.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Lynk Global",
+          "url": "https://lynk.world/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Rivada Space Networks",
+          "url": "https://rivadaspace.com/",
+          "region": "US/Germany",
+          "priority": "medium"
+        },
+        {
+          "name": "LEOsat",
+          "url": "https://leosat.com/",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "Orbcomm",
+          "url": "https://www.orbcomm.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Jio (India)",
+          "url": "https://www.jio.com/",
+          "region": "India",
+          "priority": "medium"
+        },
+        {
+          "name": "Intellian Tech",
+          "url": "https://www.intelliantech.com/en/home#",
+          "region": "Korea",
+          "priority": "medium"
+        },
+        {
+          "name": "GlobalTT",
+          "url": "https://www.globaltt.com/fr/index.html",
+          "region": "France",
+          "priority": "low"
+        },
+        {
+          "name": "HughesNet",
+          "url": "https://www.hughesnet.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "BeetleSat",
+          "url": "https://beetlesat.com/",
+          "region": "Brazil/LatinAmerica",
+          "priority": "low"
+        },
+        {
+          "name": "GetSat",
+          "url": "https://www.getsat.com/why-choose-get-sat/",
+          "region": "Israel",
+          "priority": "low"
+        },
+        {
+          "name": "Satellite Phone Store",
+          "url": "https://satellitephonestore.com/",
+          "region": "US",
+          "priority": "low"
+        }
+      ]
+    },
+    "category_03_terminal_equipment": {
+      "name": "③ 终端/设备厂商",
+      "sources": [
+        {
+          "name": "Cobham Satcom",
+          "url": "https://www.cobham.com/",
+          "region": "UK",
+          "priority": "high"
+        },
+        {
+          "name": "Kymeta Corp",
+          "url": "https://www.kymetacorp.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Aalyria",
+          "url": "https://www.aalyria.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "GreenerWave",
+          "url": "http://www.greenerwave.com/news/",
+          "region": "Canada",
+          "priority": "medium"
+        },
+        {
+          "name": "Getsat",
+          "url": "https://www.getsat.com/why-choose-get-sat/",
+          "region": "Israel",
+          "priority": "medium"
+        },
+        {
+          "name": "Alcan Systems",
+          "url": "https://www.alcansystems.com/",
+          "region": "Singapore",
+          "priority": "medium"
+        },
+        {
+          "name": "All.Space",
+          "url": "https://www.all.space/",
+          "region": "Israel",
+          "priority": "medium"
+        },
+        {
+          "name": "General Atomics",
+          "url": "https://www.ga.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Quilty Space",
+          "url": "https://www.quiltyspace.com/",
+          "region": "US",
+          "priority": "medium"
+        }
+      ]
+    },
+    "category_04_defense_military": {
+      "name": "④ 国防军事媒体",
+      "sources": [
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/category/space/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "DefenseNews",
+          "url": "https://www.defensenews.com/space/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "C4ISRNET",
+          "url": "https://www.c4isrnet.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Defense One",
+          "url": "https://www.defenseone.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Military Embedded Systems",
+          "url": "https://militaryembedded.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "High North News",
+          "url": "https://www.highnorthnews.com/en",
+          "region": "Norway",
+          "priority": "medium"
+        },
+        {
+          "name": "Military Times",
+          "url": "https://www.militarytimes.com/news/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Military.com",
+          "url": "https://www.military.com/daily-news",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Fox News Military",
+          "url": "https://www.foxnews.com/category/us/military",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "Stripes",
+          "url": "https://www.stripes.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Janes Defence",
+          "url": "https://www.janes.com/defence-news/",
+          "region": "UK",
+          "priority": "high"
+        },
+        {
+          "name": "Army Recognition",
+          "url": "https://armyrecognition.com/",
+          "region": "France",
+          "priority": "medium"
+        },
+        {
+          "name": "DVIDS Hub",
+          "url": "https://www.dvidshub.net/search/2.0?q=starlink",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "FedScoop / DefenseScoop",
+          "url": "https://defensescoop.com/",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "DoD Official News",
+          "url": "https://www.defense.gov/",
+          "region": "US",
+          "type": "Government",
+          "priority": "high"
+        },
+        {
+          "name": "DefenseNews Main",
+          "url": "https://www.defensenews.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Army Times",
+          "url": "https://www.armytimes.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Navy Times",
+          "url": "https://www.navytimes.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Air Force Times",
+          "url": "https://www.airforcetimes.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Marine Corps Times",
+          "url": "https://www.marinecorpstimes.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Naval News",
+          "url": "https://www.navalnews.com/",
+          "region": "International",
+          "priority": "medium"
+        },
+        {
+          "name": "The Drive / War Zone",
+          "url": "https://www.thedrive.com/the-war-zone",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "War on the Rocks",
+          "url": "https://warontherocks.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/",
+          "region": "International",
+          "priority": "medium"
+        },
+        {
+          "name": "Popular Mechanics (Military)",
+          "url": "https://www.popularmechanics.com/military/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "The National Interest",
+          "url": "https://www.nationalinterest.org/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "US Naval Institute (USNI)",
+          "url": "https://www.usni.org/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "AUSA (Association US Army)",
+          "url": "https://www.ausa.org/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "NDIA (National Defense Industry Assoc)",
+          "url": "https://www.ndia.org/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "SpaceWar",
+          "url": "https://www.spacewar.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Military Aerospace",
+          "url": "https://www.militaryaerospace.com/",
+          "region": "US",
+          "priority": "medium"
+        }
+      ]
+    },
+    "category_05_finance_mainstream": {
+      "name": "⑤ 财经/综合主流媒体",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/",
+          "region": "UK/Global",
+          "priority": "high"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/",
+          "region": "UK",
+          "priority": "high"
+        },
+        {
+          "name": "The Economist",
+          "url": "https://www.economist.com/",
+          "region": "UK",
+          "priority": "high"
+        },
+        {
+          "name": "BBC News (Space)",
+          "url": "https://www.bbc.com/news/topics/c2y91pley79t",
+          "region": "UK",
+          "priority": "medium"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Wired (Satellites)",
+          "url": "https://www.wired.com/tag/satellites/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Euronews (Space)",
+          "url": "https://www.euronews.com/tag/satellite",
+          "region": "Europe",
+          "priority": "medium"
+        },
+        {
+          "name": "Yahoo News",
+          "url": "https://news.yahoo.com/",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "Financial Express",
+          "url": "https://www.financialexpress.com/",
+          "region": "India",
+          "priority": "low"
+        }
+      ]
+    },
+    "category_06_tech_vertical": {
+      "name": "⑥ 科技/航天垂直媒体",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "PCMag (News)",
+          "url": "https://www.pcmag.com/news",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/",
+          "region": "US",
+          "priority": "high"
+        },
+        {
+          "name": "Aviation Today",
+          "url": "https://www.aviationtoday.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "TelecomTV",
+          "url": "https://www.telecomtv.com/",
+          "region": "UK",
+          "priority": "medium"
+        },
+        {
+          "name": "SpaceRef",
+          "url": "https://spaceref.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Urgent Communications",
+          "url": "https://urgentcomm.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Fierce Telecom",
+          "url": "https://www.fiercetelecom.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Electronics360",
+          "url": "https://electronics360.globalspec.com/",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "Riviera Maritime Media",
+          "url": "https://www.rivieramm.com/",
+          "region": "UK",
+          "priority": "low"
+        },
+        {
+          "name": "Smart Maritime Network",
+          "url": "https://smartmaritimenetwork.com/category/news/",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/",
+          "region": "UK",
+          "priority": "low"
+        },
+        {
+          "name": "RedOrbit",
+          "url": "https://www.redorbit.com/",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "Runway Girl Network",
+          "url": "https://runwaygirlnetwork.com/",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "EU Observer",
+          "url": "https://euobserver.com/",
+          "region": "Belgium",
+          "priority": "low"
+        },
+        {
+          "name": "Eurasian Times",
+          "url": "https://eurasiantimes.com/",
+          "region": "India",
+          "priority": "low"
+        },
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en",
+          "region": "Iran",
+          "priority": "low"
+        },
+        {
+          "name": "Advanced Television",
+          "url": "https://advanced-television.com/",
+          "region": "Europe",
+          "priority": "low"
+        },
+        {
+          "name": "Communications Daily",
+          "url": "https://communicationsdaily.com/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Phys.org Space News",
+          "url": "https://phys.org/space-news/satellites/",
+          "region": "International",
+          "priority": "medium"
+        },
+        {
+          "name": "ScienceDaily (Satellites)",
+          "url": "https://www.sciencedaily.com/news/space_time/satellites/",
+          "region": "US",
+          "priority": "medium"
+        },
+        {
+          "name": "Zawya (MENA)",
+          "url": "https://www.zawya.com/en/mena",
+          "region": "UAE",
+          "priority": "low"
+        },
+        {
+          "name": "Maritime Executive",
+          "url": "https://www.maritime-executive.com/",
+          "region": "US",
+          "priority": "low"
+        },
+        {
+          "name": "India Times",
+          "url": "https://www.indiatimes.com/",
+          "region": "India",
+          "priority": "low"
+        },
+        {
+          "name": "Economic Times (SatCom)",
+          "url": "https://economictimes.indiatimes.com/topic/Satellite-communication",
+          "region": "India",
+          "priority": "medium"
+        },
+        {
+          "name": "BN Americas",
+          "url": "https://www.bnamericas.com/",
+          "region": "Latin America",
+          "priority": "low"
+        }
+      ]
+    },
+    "category_07_china_aerospace": {
+      "name": "⑦ 中国航天/国企",
+      "sources": [
+        {
+          "name": "中国卫通 (China Satcom)",
+          "url": "http://www.chinasatcom.com/",
+          "region": "China",
+          "priority": "high",
+          "type": "SOE"
+        },
+        {
+          "name": "银河航天 (YinHe)",
+          "url": "http://www.yinhe.ht/",
+          "region": "China",
+          "priority": "high",
+          "type": "Private"
+        },
+        {
+          "name": "吉利时空 (Geespace)",
+          "url": "http://www.geospace.com/",
+          "region": "China",
+          "priority": "high",
+          "type": "Geely"
+        },
+        {
+          "name": "国科高科 (GuoDianGaoKe)",
+          "url": "http://www.guodiangaoke.com/web/dist/index.html#/",
+          "region": "China",
+          "priority": "medium",
+          "type": "Private"
+        },
+        {
+          "name": "华力创通 (COMMSAT)",
+          "url": "https://www.commsat.cn/",
+          "region": "China",
+          "priority": "medium",
+          "type": "Listed"
+        },
+        {
+          "name": "星联芯通 (SYLINCOM)",
+          "url": "http://www.sylincom.com/index.php?m=content&c=index&a=lists&catid=9",
+          "region": "China",
+          "priority": "medium",
+          "type": "Private"
+        },
+        {
+          "name": "航天宏图 (APSAT/Piesat)",
+          "url": "http://www.apsat.com/",
+          "region": "China",
+          "priority": "medium",
+          "type": "Listed"
+        },
+        {
+          "name": "国科天成 (HEAD Aerospace)",
+          "url": "http://www.head-aerospace.com/#/Home",
+          "region": "China",
+          "priority": "medium",
+          "type": "Private"
+        },
+        {
+          "name": "九州港航",
+          "url": "http://kw.beijing.gov.cn/",
+          "region": "China",
+          "priority": "low",
+          "type": "Government"
+        },
+        {
+          "name": "卫星界（微信公众号）",
+          "url": "https://weixin.sogou.com/weixin?type=2&query=%E5%8D%AB%E6%98%9F%E7%95%8C",
+          "region": "CN",
+          "type": "WeChat Official Account",
+          "priority": "high"
+        },
+        {
+          "name": "太空与网络（微信公众号）",
+          "url": "https://weixin.sogou.com/weixin?type=2&query=%E5%A4%AA%E7%A9%BA%E4%B8%8E%E7%BD%91%E7%BB%9C",
+          "region": "CN",
+          "type": "WeChat Official Account",
+          "priority": "high"
+        },
+        {
+          "name": "电子小氙（微信公众号）",
+          "url": "https://weixin.sogou.com/weixin?type=2&query=%E7%94%B5%E5%AD%90%E5%B0%8F%E6%B0%99",
+          "region": "CN",
+          "type": "WeChat Official Account",
+          "priority": "high"
+        },
+        {
+          "name": "航天十二院（微信公众号）",
+          "url": "https://weixin.sogou.com/weixin?type=2&query=%C8%BA%CC%EC%CA%AE%B6%FE%D4%BA",
+          "region": "CN",
+          "type": "WeChat Official Account",
+          "priority": "high"
+        },
+        {
+          "name": "科荟智库（微信公众号）",
+          "url": "https://weixin.sogou.com/weixin?type=2&query=%D3%CE%BF%C6%BB%DB%BF%C6",
+          "region": "CN",
+          "type": "WeChat Official Account",
+          "priority": "high"
+        }
+      ]
+    },
+    "category_08_government_data_cn": {
+      "name": "⑧ 政府/监管/数据库(中国)",
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "http://www.stats.gov.cn/",
+          "region": "China",
+          "type": "Government",
+          "priority": "high"
+        },
+        {
+          "name": "国家统计局数据平台",
+          "url": "https://data.stats.gov.cn/",
+          "region": "China",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "中国政府网数据",
+          "url": "http://www.gov.cn/shuju/index.htm",
+          "region": "China",
+          "type": "Government",
+          "priority": "high"
+        },
+        {
+          "name": "商务部数据中心",
+          "url": "http://data.mofcom.gov.cn/index.shtml",
+          "region": "China",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "国资委",
+          "url": "http://www.sasac.gov.cn/n2588035/n2588330/n2588360/index.html",
+          "region": "China",
+          "type": "Government",
+          "priority": "medium"
+        },
+        {
+          "name": "人民银行统计",
+          "url": "http://www.pbc.gov.cn/diaochatongjisi/116219/116319/index.html",
+          "region": "China",
+          "type": "Government",
+          "priority": "medium"
+        },
+        {
+          "name": "CEI中经网",
+          "url": "https://cyk.cei.cn/jsps/Default",
+          "region": "China",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "CEI中经网数据库",
+          "url": "https://db.cei.cn/jsps/Home",
+          "region": "China",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "CFI宏观数据",
+          "url": "https://data.cfi.cn/cfidata.aspx",
+          "region": "China",
+          "type": "Database",
+          "priority": "low"
+        },
+        {
+          "name": "CNFIN金融数据",
+          "url": "https://www.cnfin.com/data/macro-data/index.html",
+          "region": "China",
+          "type": "Database",
+          "priority": "low"
+        },
+        {
+          "name": "Statista",
+          "url": "https://www.statista.com/",
+          "region": "Global",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "OECD Data",
+          "url": "https://data.oecd.org/",
+          "region": "Global",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "World Bank China",
+          "url": "https://data.worldbank.org.cn/",
+          "region": "Global",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "BEA (US)",
+          "url": "https://www.bea.gov/",
+          "region": "US",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "HK Gov Open Data",
+          "url": "https://data.gov.hk/sc/",
+          "region": "Hong Kong",
+          "type": "Database",
+          "priority": "low"
+        },
+        {
+          "name": "CEIC Data",
+          "url": "https://www.ceicdata.com/zh-hans",
+          "region": "Global",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "199IT大数据导航",
+          "url": "http://hao.199it.com/",
+          "region": "China",
+          "type": "Directory",
+          "priority": "low"
+        },
+        {
+          "name": "Big Data Ren",
+          "url": "http://hao.bigdata.ren/",
+          "region": "China",
+          "type": "Directory",
+          "priority": "low"
+        },
+        {
+          "name": "Knoema China",
+          "url": "https://cn.knoema.com/",
+          "region": "Global",
+          "type": "Database",
+          "priority": "low"
+        }
+      ]
+    },
+    "category_09_government_intl": {
+      "name": "⑨ 政府/监管/国际",
+      "sources": [
+        {
+          "name": "FCC (US)",
+          "url": "https://www.fcc.gov/",
+          "region": "US",
+          "type": "Regulator",
+          "priority": "high"
+        },
+        {
+          "name": "FCC ECFS Search",
+          "url": "https://www.fcc.gov/ecfs/search/search-filings",
+          "region": "US",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "FCC EDocs",
+          "url": "https://www.fcc.gov/edocs",
+          "region": "US",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "FCC Report",
+          "url": "https://fcc.report/",
+          "region": "US",
+          "type": "Tool",
+          "priority": "medium"
+        },
+        {
+          "name": "ISRO (India)",
+          "url": "https://www.isro.gov.in/",
+          "region": "India",
+          "type": "Agency",
+          "priority": "high"
+        },
+        {
+          "name": "CNSA (China)",
+          "url": "http://gfplatform.cnsa.gov.cn/",
+          "region": "China",
+          "type": "Agency",
+          "priority": "high"
+        },
+        {
+          "name": "UK Government",
+          "url": "https://www.gov.uk/",
+          "region": "UK",
+          "type": "Government",
+          "priority": "medium"
+        },
+        {
+          "name": "USAspending.gov",
+          "url": "https://www.usaspending.gov/",
+          "region": "US",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "SAM.gov",
+          "url": "https://sam.gov/content/home",
+          "region": "US",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "GSA Library",
+          "url": "https://www.gsaelibrary.gsa.gov/ElibMain/home.do",
+          "region": "US",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "FCC ID Database",
+          "url": "https://fccid.io/",
+          "region": "US",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "GovTribe",
+          "url": "https://govtribe.com/file/government-file",
+          "region": "US",
+          "type": "Tool",
+          "priority": "low"
+        },
+        {
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+          "region": "US",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "SEDAR (Canada)",
+          "url": "https://www.sedar.com/search/search_form_pc_en.htm",
+          "region": "Canada",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "CNINFO (China)",
+          "url": "http://www.cninfo.com.cn/new/index",
+          "region": "China",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "NASDAQ",
+          "url": "https://www.nasdaq.com/market-activity/stocks",
+          "region": "US",
+          "type": "Market",
+          "priority": "medium"
+        },
+        {
+          "name": "EU Open Data Portal",
+          "url": "https://data.europa.eu/en",
+          "region": "EU",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/data/database",
+          "region": "EU",
+          "type": "Database",
+          "priority": "medium"
+        },
+        {
+          "name": "USA Statistics",
+          "url": "https://www.usa.gov/statistics",
+          "region": "US",
+          "type": "Database",
+          "priority": "low"
+        },
+        {
+          "name": "Data.gov (US)",
+          "url": "https://catalog.data.gov/dataset",
+          "region": "US",
+          "type": "Database",
+          "priority": "medium"
+        }
+      ]
+    },
+    "category_10_satellite_tracking": {
+      "name": "⑩ 卫星轨道/追踪工具",
+      "sources": [
+        {
+          "name": "SatBeams Packages",
+          "url": "https://www.satbeams.com/packages",
+          "region": "International",
+          "type": "Tool",
+          "priority": "high"
+        },
+        {
+          "name": "SatBeams Footprints",
+          "url": "https://www.satbeams.com/footprints",
+          "region": "International",
+          "type": "Tool",
+          "priority": "medium"
+        },
+        {
+          "name": "SatBeams Satellites DB",
+          "url": "https://www.satbeams.com/satellites",
+          "region": "International",
+          "type": "Tool",
+          "priority": "high"
+        },
+        {
+          "name": "UCS Satellite Database",
+          "url": "https://www.ucsusa.org/resources/satellite-database",
+          "region": "US",
+          "type": "Database",
+          "priority": "high"
+        },
+        {
+          "name": "Planet4589 Stats",
+          "url": "https://planet4589.org/space/stats/stats.html",
+          "region": "International",
+          "type": "Tool",
+          "priority": "high"
+        },
+        {
+          "name": "Electric Garden",
+          "url": "https://electric.garden/",
+          "region": "International",
+          "type": "Tool",
+          "priority": "medium"
+        },
+        {
+          "name": "Starlink Stats (P4589)",
+          "url": "https://planet4589.org/space/con/star/stats.html",
+          "region": "International",
+          "type": "Tool",
+          "priority": "high"
+        },
+        {
+          "name": "Starlink Tracker (SX)",
+          "url": "https://starlink.sx/",
+          "region": "International",
+          "type": "Tool",
+          "priority": "high"
+        },
+        {
+          "name": "Satellite Map",
+          "url": "https://satellitemap.space/?constellation=starlink",
+          "region": "International",
+          "type": "Tool",
+          "priority": "medium"
+        },
+        {
+          "name": "Space-Track.org",
+          "url": "https://www.space-track.org/",
+          "region": "US",
+          "type": "Official Tool",
+          "priority": "high"
+        },
+        {
+          "name": "N2YO Satellite Tracking",
+          "url": "https://www.n2yo.com/",
+          "region": "International",
+          "type": "Tool",
+          "priority": "medium"
+        },
+        {
+          "name": "Ookla Starlink Speed Test",
+          "url": "https://www.ookla.com/articles/starlink-hughesnet-viasat-performance-q4-2022",
+          "region": "US",
+          "type": "Analysis",
+          "priority": "medium"
+        },
+        {
+          "name": "Starlink Insider",
+          "url": "https://starlinkinsider.com/",
+          "region": "US",
+          "type": "Blog",
+          "priority": "medium"
+        },
+        {
+          "name": "Upguard OSINT Guide",
+          "url": "https://www.upguard.com/blog/open-source-intelligence",
+          "region": "US",
+          "type": "Guide",
+          "priority": "low"
+        }
+      ]
+    },
+    "category_11_consulting_research": {
+      "name": "⑪ 咨询/研究/投资机构",
+      "sources": [
+        {
+          "name": "Euroconsult Digital Platform",
+          "url": "https://digital-platform.euroconsult-ec.com/",
+          "region": "France/EU",
+          "type": "Consulting",
+          "priority": "high"
+        },
+        {
+          "name": "NSR (AnalytiCum)",
+          "url": "https://www.nsr.com/about/",
+          "region": "US/Canada",
+          "type": "Research",
+          "priority": "high"
+        },
+        {
+          "name": "Fortune Business Insights",
+          "url": "https://www.fortunebusinessinsights.com/",
+          "region": "India",
+          "type": "Market Research",
+          "priority": "medium"
+        },
+        {
+          "name": "Allied Market Research",
+          "url": "https://www.alliedmarketresearch.com/",
+          "region": "US",
+          "type": "Market Research",
+          "priority": "medium"
+        },
+        {
+          "name": "SIA (Satellite Industry Association)",
+          "url": "https://sia.org/",
+          "region": "US",
+          "type": "Association",
+          "priority": "high"
+        },
+        {
+          "name": "BryceTech",
+          "url": "https://brycetech.com/reports",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "Teal Group",
+          "url": "https://www.tealgroup.com/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "Morgan Stanley - Investing in Space",
+          "url": "https://www.morganstanley.com/ideas/investing-in-space",
+          "region": "US",
+          "type": "Investment Bank",
+          "priority": "high"
+        },
+        {
+          "name": "Frost & Sullivan",
+          "url": "https://www.frost.com/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "high"
+        },
+        {
+          "name": "Space Capital",
+          "url": "https://www.spacecapital.com/insights#insights-publications",
+          "region": "US",
+          "type": "VC",
+          "priority": "high"
+        },
+        {
+          "name": "Know.Space",
+          "url": "https://www.know.space/",
+          "region": "US",
+          "type": "Research",
+          "priority": "medium"
+        },
+        {
+          "name": "IBISWorld",
+          "url": "https://www.ibisworld.com/",
+          "region": "Australia",
+          "type": "Market Research",
+          "priority": "medium"
+        },
+        {
+          "name": "TrendForce (集邦咨询)",
+          "url": "https://www.trendforce.cn/",
+          "region": "Taiwan",
+          "type": "Research",
+          "priority": "medium"
+        },
+        {
+          "name": "iResearch (艾瑞咨询)",
+          "url": "https://www.iresearch.cn/",
+          "region": "China",
+          "type": "Research",
+          "priority": "medium"
+        },
+        {
+          "name": "The Space Report",
+          "url": "https://thespacereport.org/",
+          "region": "US",
+          "type": "Report",
+          "priority": "medium"
+        },
+        {
+          "name": "Research and Markets",
+          "url": "https://www.researchandmarkets.com/",
+          "region": "Ireland",
+          "type": "Aggregator",
+          "priority": "medium"
+        },
+        {
+          "name": "Business Research Insights",
+          "url": "https://www.businessresearchinsights.com/",
+          "region": "US",
+          "type": "Research",
+          "priority": "low"
+        },
+        {
+          "name": "Market Growth Reports",
+          "url": "https://www.marketgrowthreports.com/",
+          "region": "US",
+          "type": "Market Research",
+          "priority": "low"
+        },
+        {
+          "name": "Future Market Insights",
+          "url": "https://www.futuremarketinsights.com/",
+          "region": "India",
+          "type": "Market Research",
+          "priority": "low"
+        },
+        {
+          "name": "APSCC (Asia-Pacific Satellite Comm Council)",
+          "url": "https://apscc.or.kr/",
+          "region": "Korea",
+          "type": "Association",
+          "priority": "medium"
+        },
+        {
+          "name": "Aerospace Industries Association",
+          "url": "https://aerospace.org/",
+          "region": "US",
+          "type": "Association",
+          "priority": "medium"
+        },
+        {
+          "name": "Global Space Consulting",
+          "url": "https://www.globalspaceconsulting.com/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "low"
+        },
+        {
+          "name": "GlobalTechMap",
+          "url": "http://globaltechmap.com/document/index?field_id=6",
+          "region": "China",
+          "type": "Platform",
+          "priority": "low"
+        },
+        {
+          "name": "Qianzhan (前瞻产业研究院)",
+          "url": "https://x.qianzhan.com/",
+          "region": "China",
+          "type": "Research",
+          "priority": "medium"
+        },
+        {
+          "name": "CAICT (信通院) Reports",
+          "url": "http://www.caict.ac.cn/kxyj/qwfb/qwsj/",
+          "region": "China",
+          "type": "Institute",
+          "priority": "high"
+        },
+        {
+          "name": "CICS-CERT",
+          "url": "https://www.cics-cert.org.cn/web_root/webpage/ResearchResult.html",
+          "region": "China",
+          "type": "Institute",
+          "priority": "medium"
+        },
+        {
+          "name": "Seraphim Capital (Space VC)",
+          "url": "https://seraphim.vc/",
+          "region": "UK",
+          "type": "VC",
+          "priority": "high"
+        },
+        {
+          "name": "LRC Consulting",
+          "url": "https://www.consultlrc.com/",
+          "region": "France",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "SatCom Advisors",
+          "url": "https://satcomadvisors.com/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "Atlanta RF",
+          "url": "https://atlantarf.com/",
+          "region": "US",
+          "type": "RF Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "OrbitLink Consulting",
+          "url": "https://orbitlinkconsulting.com/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "Shaw Consulting Group",
+          "url": "https://shaw-consulting.net/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "SatCom Industry Group",
+          "url": "https://satcomindustrygroup.org/",
+          "region": "US",
+          "type": "Association",
+          "priority": "medium"
+        },
+        {
+          "name": "Farrpoint (Satellite Consultancy)",
+          "url": "https://www.farrpoint.com/space-satellite-consultancy",
+          "region": "UK",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "TelecanSpace",
+          "url": "https://www.telecanspace.com/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "Nova Space",
+          "url": "https://nova.space/",
+          "region": "US",
+          "type": "Space Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "MVC Satellites",
+          "url": "https://www.mvcsatellites.com/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "Satellite Logic",
+          "url": "http://www.satellitelogic.com/",
+          "region": "US",
+          "type": "Consulting",
+          "priority": "medium"
+        },
+        {
+          "name": "QYResearch China",
+          "url": "https://www.qyresearch.com.cn/",
+          "region": "China",
+          "type": "Market Research",
+          "priority": "medium"
+        }
+      ]
+    },
+    "category_12_company_lookup": {
+      "name": "⑫ 企业信息查询",
+      "sources": [
+        {
+          "name": "企查查 QCC",
+          "url": "https://www.qcc.com/",
+          "region": "China",
+          "type": "Business Registry",
+          "priority": "high"
+        },
+        {
+          "name": "天眼查 TianYanCha",
+          "url": "https://www.tianyancha.com/",
+          "region": "China",
+          "type": "Business Registry",
+          "priority": "high"
+        },
+        {
+          "name": "启信宝 QiXin",
+          "url": "https://www.qixin.com/",
+          "region": "China",
+          "type": "Business Registry",
+          "priority": "medium"
+        },
+        {
+          "name": "HangHangCha",
+          "url": "https://www.hanghangcha.com/?fromSeo=1",
+          "region": "China",
+          "type": "Business Intelligence",
+          "priority": "low"
+        },
+        {
+          "name": "GSXT (国家企业信用信息公示系统)",
+          "url": "https://www.gsxt.gov.cn/index.html",
+          "region": "China",
+          "type": "Government",
+          "priority": "high"
+        },
+        {
+          "name": "Tingshen Court Doc (裁判文书)",
+          "url": "http://tingshen.court.gov.cn/",
+          "region": "China",
+          "type": "Legal",
+          "priority": "low"
+        },
+        {
+          "name": "VAT Search (EU)",
+          "url": "https://vat-search.eu/",
+          "region": "EU",
+          "type": "Business Registry",
+          "priority": "low"
+        },
+        {
+          "name": "Corporation Wiki",
+          "url": "https://www.corporationwiki.com/",
+          "region": "US",
+          "type": "Business Directory",
+          "priority": "low"
+        },
+        {
+          "name": "Companies House (UK)",
+          "url": "https://www.gov.uk/government/organisations/companies-house",
+          "region": "UK",
+          "type": "Government",
+          "priority": "medium"
+        },
+        {
+          "name": "Offshore Leaks (ICIJ)",
+          "url": "https://offshoreleaks.icij.org/",
+          "region": "International",
+          "type": "Investigative",
+          "priority": "low"
+        },
+        {
+          "name": "Patent Search (DaweiSoft)",
+          "url": "https://pat.daweisoft.com/home",
+          "region": "China",
+          "type": "Patent",
+          "priority": "medium"
+        },
+        {
+          "name": "BidCenter China",
+          "url": "https://www.bidcenter.com.cn/",
+          "region": "China",
+          "type": "Procurement",
+          "priority": "medium"
+        },
+        {
+          "name": "GTI Sinoimex",
+          "url": "https://gti.sinoimex.com/center",
+          "region": "China",
+          "type": "Trade Data",
+          "priority": "medium"
+        },
+        {
+          "name": "HigherGov",
+          "url": "https://www.highergov.com/",
+          "region": "US",
+          "type": "Gov Contract",
+          "priority": "low"
+        },
+        {
+          "name": "Justia Contracts (Iridium Example)",
+          "url": "https://contracts.justia.com/companies/iridium-communications-inc-715/contract/80799/",
+          "region": "US",
+          "type": "Legal",
+          "priority": "low"
+        }
+      ]
+    },
+    "category_13_dod_official": {
+      "name": "⑬ 美国国防部/武装力量官网",
+      "sources": [
+        {
+          "name": "US Department of Defense",
+          "url": "https://www.defense.gov/",
+          "region": "US",
+          "type": "Government",
+          "priority": "high"
+        },
+        {
+          "name": "DoD Official",
+          "url": "https://dod.defense.gov/",
+          "region": "US",
+          "type": "Government",
+          "priority": "high"
+        },
+        {
+          "name": "US Army",
+          "url": "https://www.army.mil/",
+          "region": "US",
+          "type": "Military",
+          "priority": "high"
+        },
+        {
+          "name": "US Navy",
+          "url": "https://www.navy.mil/",
+          "region": "US",
+          "type": "Military",
+          "priority": "high"
+        },
+        {
+          "name": "US Air Force",
+          "url": "https://www.af.mil/",
+          "region": "US",
+          "type": "Military",
+          "priority": "high"
+        },
+        {
+          "name": "US Marine Corps",
+          "url": "https://www.marines.mil/",
+          "region": "US",
+          "type": "Military",
+          "priority": "medium"
+        },
+        {
+          "name": "US Space Force",
+          "url": "https://www.spaceforce.mil/",
+          "region": "US",
+          "type": "Military",
+          "priority": "high"
+        },
+        {
+          "name": "US Coast Guard",
+          "url": "https://www.uscg.mil/",
+          "region": "US",
+          "type": "Military",
+          "priority": "low"
+        }
+      ]
+    },
+    "category_14_defense_primes": {
+      "name": "⑭ 国防主承包商/军工集团",
+      "sources": [
+        {
+          "name": "Lockheed Martin",
+          "url": "https://www.lockheedmartin.com",
+          "region": "US",
+          "type": "Prime Contractor",
+          "priority": "high"
+        },
+        {
+          "name": "RTX (Raytheon Technologies)",
+          "url": "https://www.rtx.com",
+          "region": "US",
+          "type": "Prime Contractor",
+          "priority": "high"
+        },
+        {
+          "name": "Northrop Grumman",
+          "url": "https://www.northropgrumman.com",
+          "region": "US",
+          "type": "Prime Contractor",
+          "priority": "high"
+        },
+        {
+          "name": "General Dynamics",
+          "url": "https://www.gd.com",
+          "region": "US",
+          "type": "Prime Contractor",
+          "priority": "high"
+        },
+        {
+          "name": "Boeing Defense",
+          "url": "https://www.boeing.com/defense",
+          "region": "US",
+          "type": "Prime Contractor",
+          "priority": "high"
+        },
+        {
+          "name": "L3Harris",
+          "url": "https://www.l3harris.com",
+          "region": "US",
+          "type": "Prime Contractor",
+          "priority": "high"
+        },
+        {
+          "name": "Huntington Ingalls Industries (HII)",
+          "url": "https://www.hii.com",
+          "region": "US",
+          "type": "Shipbuilding",
+          "priority": "medium"
+        },
+        {
+          "name": "Raytheon Missiles & Defense",
+          "url": "https://www.raytheonmissilesanddefense.com",
+          "region": "US",
+          "type": "Defense Systems",
+          "priority": "high"
+        },
+        {
+          "name": "Collins Aerospace (RTX)",
+          "url": "https://www.collinsaerospace.com",
+          "region": "US",
+          "type": "Avionics",
+          "priority": "high"
+        },
+        {
+          "name": "Pratt & Whitney (RTX)",
+          "url": "https://www.prattwhitney.com",
+          "region": "US",
+          "type": "Aero Engines",
+          "priority": "medium"
+        },
+        {
+          "name": "Textron",
+          "url": "https://www.textron.com",
+          "region": "US",
+          "type": "Defense Industrial",
+          "priority": "medium"
+        },
+        {
+          "name": "Bell Flight (Textron)",
+          "url": "https://www.bellflight.com",
+          "region": "US",
+          "type": "Rotorcraft",
+          "priority": "medium"
+        },
+        {
+          "name": "Sikorsky (Lockheed Martin)",
+          "url": "https://www.sikorsky.com",
+          "region": "US",
+          "type": "Rotorcraft",
+          "priority": "medium"
+        },
+        {
+          "name": "Kratos Defense",
+          "url": "https://www.kratosdefense.com",
+          "region": "US",
+          "type": "Defense Systems",
+          "priority": "high"
+        },
+        {
+          "name": "Dynetics (Leidos)",
+          "url": "https://www.dynetics.com",
+          "region": "US",
+          "type": "Engineering",
+          "priority": "medium"
+        },
+        {
+          "name": "Aurora Flight Sciences (Boeing)",
+          "url": "https://www.aurora.aero",
+          "region": "US",
+          "type": "Aerospace R&D",
+          "priority": "medium"
+        },
+        {
+          "name": "Sierra Nevada Corp (SNC)",
+          "url": "https://www.sncorp.com",
+          "region": "US",
+          "type": "Space/Defense",
+          "priority": "high"
+        },
+        {
+          "name": "BAE Systems",
+          "url": "https://www.baesystems.com",
+          "region": "UK/US",
+          "type": "Prime Contractor",
+          "priority": "high"
+        },
+        {
+          "name": "Leonardo (Italy)",
+          "url": "https://www.leonardo.com",
+          "region": "Italy/EU",
+          "type": "Prime Contractor",
+          "priority": "high"
+        },
+        {
+          "name": "Metra (Metrica Inc)",
+          "url": "https://www.metricainc.com",
+          "region": "Spain",
+          "type": "SatCom/Defense",
+          "priority": "medium"
+        },
+        {
+          "name": "ManTech International",
+          "url": "https://www.mantech.com",
+          "region": "US",
+          "type": "IT Services",
+          "priority": "medium"
+        },
+        {
+          "name": "Peraton",
+          "url": "https://www.peraton.com",
+          "region": "US",
+          "type": "IT Services/Intelligence",
+          "priority": "medium"
+        },
+        {
+          "name": "CACI International",
+          "url": "https://www.caci.com",
+          "region": "US",
+          "type": "IT Services",
+          "priority": "medium"
+        }
+      ]
+    },
+    "category_15_defense_tech_startups": {
+      "name": "⑮ 国防科技/AI初创公司",
+      "sources": [
+        {
+          "name": "Anduril Industries",
+          "url": "https://www.anduril.com/",
+          "region": "US",
+          "type": "Defense Tech/AI",
+          "priority": "high"
+        },
+        {
+          "name": "Palantir Technologies",
+          "url": "https://www.palantir.com/",
+          "region": "US",
+          "type": "Data/Analytics",
+          "priority": "high"
+        },
+        {
+          "name": "Shield AI",
+          "url": "https://shield.ai/",
+          "region": "US",
+          "type": "Autonomous Systems",
+          "priority": "high"
+        },
+        {
+          "name": "Epirus (HPM)",
+          "url": "https://epirus.com/",
+          "region": "US",
+          "type": "Directed Energy",
+          "priority": "medium"
+        },
+        {
+          "name": "Saronic (USV)",
+          "url": "https://saronic.com/",
+          "region": "US",
+          "type": "Autonomous Naval",
+          "priority": "medium"
+        },
+        {
+          "name": "CRG Defense",
+          "url": "https://crgdefense.com/",
+          "region": "US",
+          "type": "Consulting/Tech",
+          "priority": "medium"
+        }
+      ]
+    },
+    "category_16_aerospace_support": {
+      "name": "⑯ 航空航天配套厂商",
+      "sources": [
+        {
+          "name": "AeroVironment",
+          "url": "https://www.avinc.com/",
+          "region": "US",
+          "type": "UAV Systems",
+          "priority": "medium"
+        },
+        {
+          "name": "SpaceWorks Enterprises",
+          "url": "https://www.spaceworks.aero/",
+          "region": "US",
+          "type": "Space Engineering",
+          "priority": "medium"
+        }
+      ]
+    },
+    "category_17_weapons_defense": {
+      "name": "⑰ 武器/防务装备（间接相关）",
+      "sources": [
+        {
+          "name": "Lewisville Armory",
+          "url": "https://www.lewisvillearmory.com",
+          "region": "US",
+          "type": "Firearms Retail",
+          "priority": "low"
+        },
+        {
+          "name": "FN Manufacturing (FN Herstal)",
+          "url": "https://www.fnmfg.com",
+          "region": "US",
+          "type": "Firearms",
+          "priority": "low"
+        },
+        {
+          "name": "Smith & Wesson",
+          "url": "https://www.smithandwesson.com",
+          "region": "US",
+          "type": "Firearms",
+          "priority": "low"
+        },
+        {
+          "name": "Sturm Ruger",
+          "url": "https://www.sturmruger.com",
+          "region": "US",
+          "type": "Firearms",
+          "priority": "low"
+        },
+        {
+          "name": "Ozark Armament",
+          "url": "https://www.ozarkarmament.com",
+          "region": "US",
+          "type": "Firearms Accessories",
+          "priority": "low"
+        }
+      ]
+    }
+  },
+  "search_strategy_v4": {
+    "default_language": "en",
+    "chinese_sources_default": true,
+    "chinese_sources_round": "R4 (第4轮自动启用)",
+    "chinese_sources_disable_trigger": "用户明确说只要英文时跳过R4",
+    "search_rounds": 4,
+    "round_details": {
+      "R1": "核心事实搜索(英文) — web_search → top3篇web_fetch全文",
+      "R2": "动态与反应搜索(英文) — 公司公告+财经媒体",
+      "R3": "技术深挖与分析(英文) — 技术博客+咨询报告",
+      "R4": "中文背景补充(默认启用) — 航天系+研究院系+财经媒体"
+    }
+  },
+  "article_template_v4": {
+    "structure": {
+      "section_0": "摘要(200-350字，三段论预告)",
+      "section_1": "一、事件梳理/问题描述（基本信息+背景脉络+核心数据+各方反应）",
+      "section_2": "二、深入分析（混合分支：技术/动因/行业影响/军事意义/企业影响 按需组合）",
+      "section_3": "三、启示与建议（对企业启示+对机构启示+具体建议表格）"
+    },
+    "footnotes_required": true,
+    "footnote_format": "正文上标[n] + Word原生脚注 + 信源分级标记[官][媒][专][库]",
+    "word_target_flexible": true,
+    "word_ranges": {
+      "compact": 3600,
+      "standard": 5000,
+      "extended": 6500
+    }
+  },
+  "doc_format_v4": {
+    "paper_size": "A4 (210mm x 297mm)",
+    "fonts": {
+      "heading_1": {
+        "font": "SimHei",
+        "size_pt": 16,
+        "bold": true,
+        "label": "三号黑体"
+      },
+      "heading_2": {
+        "font": "KaiTi",
+        "size_pt": 16,
+        "label": "三号楷体"
+      },
+      "heading_3": {
+        "font": "FangSong",
+        "size_pt": 16,
+        "bold": true,
+        "label": "三号仿宋加粗"
+      },
+      "heading_4": {
+        "font": "FangSong",
+        "size_pt": 16,
+        "label": "三号仿宋不加粗"
+      },
+      "body": {
+        "font": "FangSong_GB2312",
+        "size_pt": 16,
+        "line_spacing_fixed_pts": 28,
+        "label": "三号仿宋GB，行距28磅固定值"
+      },
+      "table_caption": {
+        "font": "FangSong",
+        "size_pt": 14,
+        "bold": true,
+        "align": "center",
+        "line_spacing": "single",
+        "label": "四号仿宋加粗居中单倍行距"
+      },
+      "table_body": {
+        "font": "FangSong",
+        "size_pt": 14,
+        "line_spacing": "single",
+        "label": "四号仿宋不加粗单倍行距"
+      },
+      "figure_caption": {
+        "font": "FangSong",
+        "size_pt": 14,
+        "bold": true,
+        "align": "center",
+        "label": "四号仿宋加粗居中"
+      },
+      "footnote": {
+        "font": "SimSun",
+        "size_pt": 10.5,
+        "label": "五号宋体"
+      }
+    }
+  }
+}
